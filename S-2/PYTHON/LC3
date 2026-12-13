@@ -1,0 +1,13 @@
+Write a program to print the multiplication table for the given number.
+
+num = int(input("Enter a number:"))
+
+n=10
+table = input("The mul values are:")
+mul=n*num
+
+
+for (i=0;i<=n,i++)
+{
+ print(n "*" num = mul)
+}
