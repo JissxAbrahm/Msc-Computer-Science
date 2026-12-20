@@ -1,0 +1,20 @@
+    9. Write a program to print the pattern  given below
+         *
+    ***
+   *****
+  *******
+ *********
+***********
+According to user requirements, collect the number of lines needed from users.
+
+n = int(input("Enter the number of lines: "))
+
+for i in range(1, n + 1):
+
+    for j in range(n - i):
+        print(" ", end="")
+
+    for j in range(2 * i - 1):
+        print("*", end="")
+
+    print()
