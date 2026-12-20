@@ -1,0 +1,31 @@
+    12. Write a program that accepts a name (string), age (integer), and GPA (float) from the user and displays the information using various formatting techniques:
+    • Using string concatenation
+    • Using str.format() method
+    • Using f-strings
+    • Using % formatting
+Sample Output Line:
+Hello John, you are 20 years old, and your GPA is 3.75
+
+
+//
+
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+gpa = float(input("Enter your GPA: "))
+
+# 1. Using String Concatenation
+print("\nUsing String Concatenation:")
+print("Hello " + name + ", you are " + str(age) +
+      " years old, and your GPA is " + str(gpa))
+
+# 2. Using str.format() method
+print("\nUsing str.format():")
+print("Hello {}, you are {} years old, and your GPA is {}".format(name, age, gpa))
+
+# 3. Using f-strings
+print("\nUsing f-strings:")
+print(f"Hello {name}, you are {age} years old, and your GPA is {gpa}")
+
+# 4. Using % formatting
+print("\nUsing % formatting:")
+print("Hello %s, you are %d years old, and your GPA is %.2f" % (name, age, gpa))
