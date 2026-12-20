@@ -1,0 +1,17 @@
+     Write a program to print the pattern given below
+ 1 2 3 4 
+  1 2 3 
+   1 2 
+    1
+According to user requirements, collect the number of lines needed from users.
+//
+n = int(input("Enter the number of lines: "))
+
+for i in range(n, 0, -1):
+    for j in range(n - i):
+        print(" ", end=" ")
+
+    for k in range(1, i + 1):
+        print(k, end=" ")
+
+    print()
